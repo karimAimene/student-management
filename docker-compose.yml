@@ -1,0 +1,10 @@
+# A local Oracle database for trying the application. The passwords are for this local copy only.
+services:
+  oracle:
+    image: ghcr.io/gvenzl/oracle-free:slim-faststart
+    container_name: school-db
+    environment:
+      ORACLE_PASSWORD: LabOnly_1
+      APP_USER: school
+      APP_USER_PASSWORD: LabOnly_1
+    ports: ["127.0.0.1:1521:1521"]
